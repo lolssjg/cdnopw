@@ -214,7 +214,6 @@ if [[ -f $csv_file ]]; then
             "type": "'"$record_type"'",
             "name": "'"$subdomain.$domain"'",
             "content": "'"$ip"'",
-            #"ttl": 60,
             "proxied": false
         }'
         response=$(curl -s -X POST "$url" -H "X-Auth-Email: $x_email" -H "X-Auth-Key: $api_key" -H "Content-Type: application/json" -d "$data")
