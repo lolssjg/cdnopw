@@ -113,6 +113,7 @@ if [ "$IP_ADDR" = "ipv6" ] ; then
 fi
 
 case $clien in
+  "9") CLIEN=homeproxy;;
   "8") CLIEN=vssr;;
   "7") CLIEN=v2raya;;
   "6") CLIEN=bypass;;
@@ -214,7 +215,7 @@ if [[ -f $csv_file ]]; then
             "type": "'"$record_type"'",
             "name": "'"$subdomain.$domain"'",
             "content": "'"$ip"'",
-            "ttl": 60,
+	    "ttl": 60,
             "proxied": false
         }'
         response=$(curl -s -X POST "$url" -H "X-Auth-Email: $x_email" -H "X-Auth-Key: $api_key" -H "Content-Type: application/json" -d "$data")
