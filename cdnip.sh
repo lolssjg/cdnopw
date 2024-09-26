@@ -113,6 +113,7 @@ if [ "$IP_ADDR" = "ipv6" ] ; then
 fi
 
 case $clien in
+  "10") CLIEN=mihomo;;
   "9") CLIEN=homeproxy;;
   "8") CLIEN=vssr;;
   "7") CLIEN=v2raya;;
