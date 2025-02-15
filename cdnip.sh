@@ -114,7 +114,7 @@ fi
 
 case $clien in
   "11") CLIEN=shellcrash;;
-  "10") CLIEN=mihomo;;
+  "10") CLIEN=nikki;;
   "9") CLIEN=homeproxy;;
   "8") CLIEN=vssr;;
   "7") CLIEN=v2raya;;
